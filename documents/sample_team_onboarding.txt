@@ -1,0 +1,49 @@
+TEAM ONBOARDING GUIDE (SAMPLE DOCUMENT)
+
+Welcome aboard. This guide covers your first two weeks. Your manager
+owns your onboarding plan, but the practical details live here.
+
+LAPTOP AND ACCOUNTS
+Your laptop ships pre-imaged. On first boot, sign in with your company
+email and enroll in the device manager when prompted. Password manager
+access (1Password) arrives via email invite on day one — accept it
+before doing anything else, because every other credential lives there.
+
+VPN ACCESS
+We use WireGuard for VPN. To get access, post a request in the #it-help
+Slack channel with your device name; IT will send you a config file
+within one business day. The VPN is required for the staging environment
+and the internal wiki, but not for email or Slack.
+
+MEETINGS AND RHYTHM
+Daily standup is at 9:30 AM in the team channel, Monday through Friday,
+fifteen minutes, cameras optional. Sprint planning happens every second
+Tuesday. Demo Friday is the last Friday of the month — everyone shows
+something, however small.
+
+EXPENSES
+Anything under 75 dollars can be expensed without pre-approval: books,
+small tools, a taxi when transit fails you. Above that, get a written
+okay from your manager first. Submit receipts through Expensify within
+thirty days. The company card is for managers only; everyone else pays
+and reclaims.
+
+TIME OFF
+You have 24 days of paid leave per year, plus public holidays. Book
+leave in the HR portal at least two weeks ahead for anything longer than
+two days. Nobody counts sick days — just tell your manager you're out.
+
+PAYROLL
+Salary lands on the 25th of each month. If the 25th falls on a weekend,
+you're paid the Friday before. Payslips appear in the HR portal.
+
+THE RAFIQ PROGRAM
+Every new joiner is paired with a "rafiq" — a buddy outside your direct
+team who answers the questions you feel silly asking your manager.
+Your rafiq is assigned in your first week and buys you coffee, on the
+company, in weeks one and four. That coffee is pre-approved; expense it.
+
+BUILDING ACCESS
+The office door code rotates monthly and is posted in #facilities.
+Badge requests go through the HR portal under "Workplace". Weekend
+access requires manager approval, applied at least a day in advance.

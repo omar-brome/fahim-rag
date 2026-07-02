@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is the maximum line length for Python code?",
+    "expected_source": "sample_python_standards.md"
+  },
+  {
+    "question": "Which testing framework do we use, and what's the minimum coverage requirement?",
+    "expected_source": "sample_python_standards.md"
+  },
+  {
+    "question": "What logging library should application code use?",
+    "expected_source": "sample_python_standards.md"
+  },
+  {
+    "question": "Who is the information broker in Zafar and where does she operate?",
+    "expected_source": "sample_dnd_campaign.md"
+  },
+  {
+    "question": "What is Vizier Malik's secret?",
+    "expected_source": "sample_dnd_campaign.md"
+  },
+  {
+    "question": "What is the house rule for flanking?",
+    "expected_source": "sample_dnd_campaign.md"
+  },
+  {
+    "question": "How do I get VPN access?",
+    "expected_source": "sample_team_onboarding.txt"
+  },
+  {
+    "question": "How much can I expense without pre-approval?",
+    "expected_source": "sample_team_onboarding.txt"
+  },
+  {
+    "question": "What is the rafiq program?",
+    "expected_source": "sample_team_onboarding.txt"
+  }
+]
